@@ -1,184 +1,184 @@
 {
   "Header": {
-    "title": "We are a Landing Page",
-    "paragraph": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Duis sed dapibus leo nec ornare diam sed commodo nibh ante facilisis bibendum."
+    "title": "Axisure: Equity Marketplace for Nigerian Startups",
+    "paragraph": "Axisure is a transparent market where founders list equity and investors buy shares in early-stage startups. Providing a fair alternative to loans with structured verification, protection, and growth support."
   },
   "About": {
-    "paragraph": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.",
+    "paragraph": "Axisure serves as an equity marketplace, incubator, and funding platform built for Nigerian startups. It connects founders with investors through a trustworthy system, enabling idea-stage companies to raise capital without debt. With features like standardized evaluations, escrow protection, and milestone tracking, Axisure creates opportunities for all stages of growth.",
     "Why": [
-      "Lorem ipsum dolor",
-      "Tempor incididunt",
-      "Lorem ipsum dolor",
-      "Incididunt ut labore"
+      "Access to investors without loans",
+      "Transparent equity sales",
+      "Structured guidance and incubation",
+      "Credibility through verified evaluations"
     ],
     "Why2": [
-      "Aliquip ex ea commodo",
-      "Lorem ipsum dolor",
-      "Exercitation ullamco",
-      "Lorem ipsum dolor"
+      "Verified deal flow with risk scores",
+      "Escrow and milestone protection",
+      "Low-minimum investments",
+      "Access to early-stage opportunities"
     ]
   },
   "Gallery": [
     {
-      "title": "Project Title",
-      "largeImage": "img/portfolio/01-large.jpg",
-      "smallImage": "img/portfolio/01-small.jpg"
+      "title": "Idea-Stage Startup",
+      "largeImage": "img/portfolio/idea-stage-large.jpg",
+      "smallImage": "img/portfolio/idea-stage-small.jpg"
     },
     {
-      "title": "Project Title",
-      "largeImage": "img/portfolio/02-large.jpg",
-      "smallImage": "img/portfolio/02-small.jpg"
+      "title": "Prototype Development",
+      "largeImage": "img/portfolio/prototype-large.jpg",
+      "smallImage": "img/portfolio/prototype-small.jpg"
     },
     {
-      "title": "Project Title",
-      "largeImage": "img/portfolio/03-large.jpg",
-      "smallImage": "img/portfolio/03-small.jpg"
+      "title": "MVP Launch",
+      "largeImage": "img/portfolio/mvp-large.jpg",
+      "smallImage": "img/portfolio/mvp-small.jpg"
     },
     {
-      "title": "Project Title",
-      "largeImage": "img/portfolio/04-large.jpg",
-      "smallImage": "img/portfolio/04-small.jpg"
+      "title": "Growth Phase",
+      "largeImage": "img/portfolio/growth-large.jpg",
+      "smallImage": "img/portfolio/growth-small.jpg"
     },
     {
-      "title": "Project Title",
-      "largeImage": "img/portfolio/05-large.jpg",
-      "smallImage": "img/portfolio/05-small.jpg"
+      "title": "Investor Dashboard",
+      "largeImage": "img/portfolio/dashboard-large.jpg",
+      "smallImage": "img/portfolio/dashboard-small.jpg"
     },
     {
-      "title": "Project Title",
-      "largeImage": "img/portfolio/06-large.jpg",
-      "smallImage": "img/portfolio/06-small.jpg"
+      "title": "Mahito Coin Integration",
+      "largeImage": "img/portfolio/mahito-large.jpg",
+      "smallImage": "img/portfolio/mahito-small.jpg"
     },
     {
-      "title": "Project Title",
-      "largeImage": "img/portfolio/07-large.jpg",
-      "smallImage": "img/portfolio/07-small.jpg"
+      "title": "Community Network",
+      "largeImage": "img/portfolio/community-large.jpg",
+      "smallImage": "img/portfolio/community-small.jpg"
     },
     {
-      "title": "Project Title",
-      "largeImage": "img/portfolio/08-large.jpg",
-      "smallImage": "img/portfolio/08-small.jpg"
+      "title": "Evaluation Reports",
+      "largeImage": "img/portfolio/reports-large.jpg",
+      "smallImage": "img/portfolio/reports-small.jpg"
     },
     {
-      "title": "Project Title",
-      "largeImage": "img/portfolio/09-large.jpg",
-      "smallImage": "img/portfolio/09-small.jpg"
+      "title": "African Expansion",
+      "largeImage": "img/portfolio/africa-large.jpg",
+      "smallImage": "img/portfolio/africa-small.jpg"
     }
   ],
   "Services": [
     {
-      "icon": "fa fa-wordpress",
-      "name": "Lorem ipsum dolor",
-      "text": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Duis sed dapibus leo nec ornare diam sedasd commodo nibh ante facilisis bibendum dolor feugiat at."
+      "icon": "fa fa-shopping-cart",
+      "name": "Marketplace",
+      "text": "Where startup equity is listed and traded, including profiles, valuations, equity offered, milestones, metrics, and risk scores."
     },
     {
-      "icon": "fa fa-cart-arrow-down",
-      "name": "Consectetur adipiscing",
-      "text": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Duis sed dapibus leo nec ornare diam sedasd commodo nibh ante facilisis bibendum dolor feugiat at."
+      "icon": "fa fa-check-circle",
+      "name": "Evaluation System",
+      "text": "Standardized scoring guidelines similar to IFRS, tailored for startups with AI-assisted analysis."
     },
     {
-      "icon": "fa fa-cloud-download",
-      "name": "Lorem ipsum dolor",
-      "text": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Duis sed dapibus leo nec ornare diam sedasd commodo nibh ante facilisis bibendum dolor feugiat at."
+      "icon": "fa fa-coins",
+      "name": "Mahito Coin",
+      "text": "Used for signaling, incentives, and escrow-related actions within the ecosystem."
     },
     {
-      "icon": "fa fa-language",
-      "name": "Consectetur adipiscing",
-      "text": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Duis sed dapibus leo nec ornare diam sedasd commodo nibh ante facilisis bibendum dolor feugiat at."
+      "icon": "fa fa-lock",
+      "name": "Escrow System",
+      "text": "Protects investor funds by releasing them based on verified milestones."
     },
     {
-      "icon": "fa fa-plane",
-      "name": "Lorem ipsum dolor",
-      "text": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Duis sed dapibus leo nec ornare diam sedasd commodo nibh ante facilisis bibendum dolor feugiat at."
+      "icon": "fa fa-rocket",
+      "name": "Incubation Engine",
+      "text": "Provides training, traction strategies, and support for listed startups."
     },
     {
-      "icon": "fa fa-pie-chart",
-      "name": "Consectetur adipiscing",
-      "text": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Duis sed dapibus leo nec ornare diam sedasd commodo nibh ante facilisis bibendum dolor feugiat at."
+      "icon": "fa fa-users",
+      "name": "Community Engine",
+      "text": "AXSURE Network for founders and professionals, with industry groups starting in agriculture."
     }
   ],
   "Testimonials": [
     {
-      "img": "img/testimonials/01.jpg",
-      "text": "\"Lorem ipsum dolor sit amet, consectetur adipiscing elit. Duis sed dapibus leo nec ornare diam sedasd commodo nibh ante facilisis bibendum dolor feugiat at.\"",
-      "name": "John Doe"
+      "img": "img/testimonials/founder1.jpg",
+      "text": "\"Axisure gave my idea-stage startup the credibility and investor access I needed without taking on debt.\"",
+      "name": "Chidi Okoye, Founder"
     },
     {
-      "img": "img/testimonials/02.jpg",
-      "text": "\"Lorem ipsum dolor sit amet, consectetur adipiscing elit. Duis sed dapibus leo nec ornare diam sedasd commodo nibh ante facilisis bibendum dolor feugiat at.\"",
-      "name": "Johnathan Doe"
+      "img": "img/testimonials/investor1.jpg",
+      "text": "\"The escrow protection and risk scores make investing in Nigerian startups feel secure and transparent.\"",
+      "name": "Aisha Bello, Investor"
     },
     {
-      "img": "img/testimonials/03.jpg",
-      "text": "\"Lorem ipsum dolor sit amet, consectetur adipiscing elit. Duis sed dapibus leo nec ornare diam sedasd commodo nibh ante facilisis bibendum dolor feugiat at.\"",
-      "name": "John Doe"
+      "img": "img/testimonials/founder2.jpg",
+      "text": "\"Thanks to Axisure's incubation, we hit our milestones faster and unlocked growth capital.\"",
+      "name": "Emeka Nwosu, Startup CEO"
     },
     {
-      "img": "img/testimonials/04.jpg",
-      "text": "\"Lorem ipsum dolor sit amet, consectetur adipiscing elit. Duis sed dapibus leo nec ornare diam sedasd commodo nibh ante facilisis bibendum dolor feugiat at.\"",
-      "name": "Johnathan Doe"
+      "img": "img/testimonials/investor2.jpg",
+      "text": "\"Low-minimum investments allow me to diversify across early-stage opportunities in Africa.\"",
+      "name": "Tunde Adebayo, Diaspora Investor"
     },
     {
-      "img": "img/testimonials/05.jpg",
-      "text": "\"Lorem ipsum dolor sit amet, consectetur adipiscing elit. Duis sed dapibus leo nec ornare diam sedasd commodo nibh ante facilisis bibendum dolor feugiat at.\"",
-      "name": "John Doe"
+      "img": "img/testimonials/founder3.jpg",
+      "text": "\"The community engine connected me with experts in agriculture, transforming my business.\"",
+      "name": "Fatima Yusuf, Agri-Tech Founder"
     },
     {
-      "img": "img/testimonials/06.jpg",
-      "text": "\"Lorem ipsum dolor sit amet, consectetur adipiscing elit. Duis sed dapibus leo nec ornare diam sedasd commodo nibh ante facilisis bibendum dolor feugiat at.\"",
-      "name": "Johnathan Doe"
+      "img": "img/testimonials/investor3.jpg",
+      "text": "\"Axisure's standardized reports help me evaluate deals quickly and confidently.\"",
+      "name": "Olumide Johnson, Venture Fund Manager"
     }
   ],
   "Team": [
     {
-      "img": "img/team/01.jpg",
-      "name": "John Doe",
-      "job": "Director"
+      "img": "img/team/founder.jpg",
+      "name": "Axisure Founder",
+      "job": "CEO & Visionary"
     },
     {
-      "img": "img/team/02.jpg",
-      "name": "Mike Doe",
-      "job": "Senior Designer"
+      "img": "img/team/tech-lead.jpg",
+      "name": "Tech Lead",
+      "job": "CTO"
     },
     {
-      "img": "img/team/03.jpg",
-      "name": "Jane Doe",
-      "job": "Senior Designer"
+      "img": "img/team/investor-relations.jpg",
+      "name": "Investor Relations",
+      "job": "Head of Partnerships"
     },
     {
-      "img": "img/team/04.jpg",
-      "name": "Karen Doe",
-      "job": "Project Manager"
+      "img": "img/team/community-manager.jpg",
+      "name": "Community Manager",
+      "job": "Head of Ecosystem"
     }
   ],
   "Contact": {
-    "address": "4321 California St, San Francisco, CA 12345 ",
-    "phone": "+1 123 456 1234",
-    "email": "info@company.com",
-    "facebook": "fb.com",
-    "twitter": "twitter.com",
-    "youtube": "youtube.com"
+    "address": "Lagos, Nigeria",
+    "phone": "+234-XXX-XXXXXXX",
+    "email": "info@axisure.com",
+    "facebook": "facebook.com/axisure",
+    "twitter": "x.com/axisure",
+    "youtube": "youtube.com/axisure"
   },
   "Features": [
     {
-      "icon": "fa fa-comments-o",
-      "title": "Lorem ipsum",
-      "text": "Lorem ipsum dolor sit amet placerat facilisis felis mi in tempus eleifend pellentesque natoque etiam."
+      "icon": "fa fa-handshake-o",
+      "title": "Founder Benefits",
+      "text": "Raise capital transparently, gain guidance, and join a curated network."
     },
     {
-      "icon": "fa fa-bullhorn",
-      "title": "Lorem ipsum",
-      "text": "Lorem ipsum dolor sit amet placerat facilisis felis mi in tempus eleifend pellentesque natoque etiam."
+      "icon": "fa fa-shield",
+      "title": "Investor Protection",
+      "text": "Verified deals, escrow, and milestone tracking for secure investments."
     },
     {
-      "icon": "fa fa-group",
-      "title": "Lorem ipsum",
-      "text": "Lorem ipsum dolor sit amet placerat facilisis felis mi in tempus eleifend pellentesque natoque etiam."
+      "icon": "fa fa-globe",
+      "title": "Accessibility",
+      "text": "Open to idea-stage founders, diaspora investors, and small businesses."
     },
     {
-      "icon": "fa fa-magic",
-      "title": "Lorem ipsum",
-      "text": "Lorem ipsum dolor sit amet placerat facilisis felis mi in tempus eleifend pellentesque natoque etiam."
+      "icon": "fa fa-line-chart",
+      "title": "Future Vision",
+      "text": "Become Africa's primary equity marketplace for startup growth."
     }
   ]
 }
